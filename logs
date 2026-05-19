@@ -1,0 +1,15 @@
+
+> dhali-shrinking-spacer@1.0.0 build
+> wp-scripts build
+
+asset index.js 2.08 KiB [emitted] [minimized] (name: index)
+asset index.asset.php 156 bytes [emitted] (name: index)
+Entrypoint index 2.24 KiB = index.js 2.08 KiB index.asset.php 156 bytes
+orphan modules 238 KiB [orphan] 339 modules
+built modules 3.6 KiB [built]
+  cacheable modules 1.05 KiB
+    ./node_modules/react/jsx-runtime.js 214 bytes [built] [code generated]
+    ./node_modules/react/cjs/react-jsx-runtime.production.min.js 859 bytes [built] [code generated]
+  ./src/index.js + 5 modules 2.51 KiB [not cacheable] [built] [code generated]
+  external "React" 42 bytes [built] [code generated]
+webpack 5.106.2 compiled successfully in 645 ms

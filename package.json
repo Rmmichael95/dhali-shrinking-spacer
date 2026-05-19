@@ -1,0 +1,15 @@
+{
+  "name": "dhali-shrinking-spacer",
+  "version": "1.0.0",
+  "description": "Extends the core WordPress spacer to act as a shrinking flexbox spring.",
+  "author": "Ryan Michael Sullivan",
+  "main": "build/index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "devDependencies": {
+    "@wordpress/icons": "^13.1.0",
+    "@wordpress/scripts": "^27.0.0"
+  }
+}

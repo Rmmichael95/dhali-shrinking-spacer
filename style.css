@@ -1,0 +1,13 @@
+/* Core flex-shrink logic to override fixed inline widths */
+.wp-block-spacer.is-shrinking-spacer {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+
+/* Remove the spacer on mobile to allow the row elements to drop cleanly */
+@media (max-width: 781px) {
+  .wp-block-spacer.is-shrinking-spacer {
+    display: none !important;
+  }
+}
